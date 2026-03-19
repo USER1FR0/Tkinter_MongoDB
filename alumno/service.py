@@ -56,7 +56,7 @@ def buscar(cve, nom, eda, cveGru, root):
     if len(resultados) > 1:
         lista = "\n".join(f"{d['cveAlu']}   | {d['nomAlu']}  | {d['edaAlu']} | {d['cveGru']}" for d in resultados)
         messagebox.showinfo("Múltiples resultados",
-                            f"Se encontraron {len(resultados)} alumnos: \n\nClave  | Nombre  | Edad  | Grupo    \n\Tn{lista}")
+                            f"Se encontraron {len(resultados)} alumnos: \n\nClave  | Nombre  | Edad  | Grupo    \n\n{lista}")
         return None
 
     return resultados[0]
