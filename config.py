@@ -1,0 +1,5 @@
+MONGO_URI    = "mongodb://localhost:27017/"
+MONGO_DB     = "BD_GrupoAlumno"
+BACKUP       = r"C:\Backup_Mongo"
+MONGODUMP    = r"C:\Program Files\MongoDB\Tools\100\bin\mongodump.exe"
+MONGORESTORE = r"C:\Program Files\MongoDB\Tools\100\bin\mongorestore.exe"
